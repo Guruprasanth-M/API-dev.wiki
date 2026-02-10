@@ -231,12 +231,12 @@ const signup = async (username, password, email, phone) => {
 
 The user must verify their email before they can log in:
 
-→ [POST /verify](Verify.md)
+→ [POST /verify](Verify)
 
 If the verification email wasn't received:
 
-→ [POST /resendverification](ResendVerification.md)
+→ [POST /resendverification](ResendVerification)
 
 ---
 
-*See also: [Login](Login.md) · [Verify](Verify.md) · [Error Handling](../Error-Handling.md)*
+*See also: [Login](Login) · [Verify](Verify) · [Error Handling](Error-Handling)*

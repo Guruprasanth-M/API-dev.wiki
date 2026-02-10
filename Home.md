@@ -18,42 +18,42 @@ All endpoints accept `POST` requests and return JSON responses. Protected endpoi
 ## Table of Contents
 
 ### Getting Started
-- [Authentication Overview](Authentication-Overview.md)
-- [Error Handling](Error-Handling.md)
-- [Database Schema](Database-Schema.md)
+- [Authentication Overview](Authentication-Overview)
+- [Error Handling](Error-Handling)
+- [Database Schema](Database-Schema)
 
 ### Endpoints — Authentication
 | # | Endpoint | Wiki | Auth Required |
 |---|----------|------|:---:|
-| 1 | `POST /signup` | [Signup](endpoints/Signup.md) | No |
-| 2 | `POST /login` | [Login](endpoints/Login.md) | No |
-| 3 | `POST /logout` | [Logout](endpoints/Logout.md) | Yes |
-| 4 | `POST /refresh` | [Refresh Token](endpoints/Refresh.md) | No |
+| 1 | `POST /signup` | [Signup](Signup) | No |
+| 2 | `POST /login` | [Login](Login) | No |
+| 3 | `POST /logout` | [Logout](Logout) | Yes |
+| 4 | `POST /refresh` | [Refresh Token](Refresh) | No |
 
 ### Endpoints — Email Verification
 | # | Endpoint | Wiki | Auth Required |
 |---|----------|------|:---:|
-| 5 | `POST /verify` | [Verify Email](endpoints/Verify.md) | No |
-| 6 | `POST /resendverification` | [Resend Verification](endpoints/ResendVerification.md) | No |
+| 5 | `POST /verify` | [Verify Email](Verify) | No |
+| 6 | `POST /resendverification` | [Resend Verification](ResendVerification) | No |
 
 ### Endpoints — Password Reset
 | # | Endpoint | Wiki | Auth Required |
 |---|----------|------|:---:|
-| 7 | `POST /requestpasswordreset` | [Request Password Reset](endpoints/RequestPasswordReset.md) | No |
-| 8 | `POST /resetpassword` | [Reset Password](endpoints/ResetPassword.md) | No |
+| 7 | `POST /requestpasswordreset` | [Request Password Reset](RequestPasswordReset) | No |
+| 8 | `POST /resetpassword` | [Reset Password](ResetPassword) | No |
 
 ### Endpoints — User
 | # | Endpoint | Wiki | Auth Required |
 |---|----------|------|:---:|
-| 9 | `POST /userexists` | [User Exists](endpoints/UserExists.md) | Optional |
-| 10 | `POST /isloggedin` | [Is Logged In](endpoints/IsLoggedIn.md) | Yes |
-| 11 | `POST /about` | [About](endpoints/About.md) | Yes |
-| 12 | `POST /test` | [Test / Debug](endpoints/Test.md) | Yes |
+| 9 | `POST /userexists` | [User Exists](UserExists) | Optional |
+| 10 | `POST /isloggedin` | [Is Logged In](IsLoggedIn) | Yes |
+| 11 | `POST /about` | [About](About) | Yes |
+| 12 | `POST /test` | [Test / Debug](Test) | Yes |
 
 ### Architecture
-- [Project Structure](Architecture.md)
-- [Services Reference](Services-Reference.md)
-- [Environment Variables](Environment-Variables.md)
+- [Project Structure](Architecture)
+- [Services Reference](Services-Reference)
+- [Environment Variables](Environment-Variables)
 
 ---
 
@@ -152,4 +152,3 @@ All responses follow this structure:
 ---
 
 *Last updated: February 2026*
-

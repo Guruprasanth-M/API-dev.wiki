@@ -124,4 +124,4 @@ Migrations are located in `src/Database/migrations/` and run automatically on ea
 
 ---
 
-*See also: [Environment Variables](Environment-Variables.md) · [Architecture](Architecture.md)*
+*See also: [Environment Variables](Environment-Variables) · [Architecture](Architecture)*
