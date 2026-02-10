@@ -178,4 +178,4 @@ Client                                Server
 
 ---
 
-*See also: [Login](Login) · [Logout](Logout) · [Refresh](Refresh) · [Environment Variables](Environment-Variables)*
+*See also: [Login](endpoints/Login.md) · [Logout](endpoints/Logout.md) · [Refresh](endpoints/Refresh.md) · [Environment Variables](Environment-Variables.md)*

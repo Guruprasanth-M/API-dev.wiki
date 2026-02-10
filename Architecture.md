@@ -62,7 +62,31 @@ api/
 │           ├── 03_verification.up.sql
 │           ├── 03_verification.down.sql
 │           ├── 04_password_reset.up.sql
-│           └── 04_password_reset.down.sql
+│           ├── 04_password_reset.down.sql
+│           ├── 05_sessions_oauth.up.sql
+│           └── 05_sessions_oauth.down.sql
+│
+├── notes/                        # Notes module (optional, removable)
+│   ├── load.php                  # Module bootstrap — defines NOTES_PATH
+│   ├── Controllers/              # Notes endpoint handlers
+│   │   ├── FolderCreateController.php
+│   │   ├── FolderListController.php
+│   │   ├── FolderRenameController.php
+│   │   ├── FolderDeleteController.php
+│   │   ├── FolderNotesController.php
+│   │   ├── NoteCreateController.php
+│   │   ├── NoteGetController.php
+│   │   ├── NoteEditController.php
+│   │   └── NoteDeleteController.php
+│   ├── Store/                    # Notes business logic
+│   │   ├── Folder.php
+│   │   └── Note.php
+│   └── Database/
+│       └── migrations/
+│           ├── 01_folders.up.sql
+│           ├── 01_folders.down.sql
+│           ├── 02_notes.up.sql
+│           └── 02_notes.down.sql
 │
 └── wiki/                         # This documentation
 ```
@@ -137,14 +161,16 @@ URL: /api/login
      └─ calls: (new LoginController(...))->handle()
 ```
 
-**Convention:** To add a new endpoint, create `{Name}Controller.php` in `src/Controllers/`. The endpoint URL is the class name minus "Controller", lowercased.
+**Convention:** To add a new endpoint, create `{Name}Controller.php` in `src/Controllers/` (or in a module's `Controllers/` directory). The endpoint URL is the class name minus "Controller", lowercased.
 
-| File Name | URL Endpoint |
-|-----------|-------------|
-| `SignupController.php` | `/signup` |
-| `LoginController.php` | `/login` |
-| `UserExistsController.php` | `/userexists` |
-| `RequestPasswordResetController.php` | `/requestpasswordreset` |
+| File Name | URL Endpoint | Module |
+|-----------|-------------|--------|
+| `SignupController.php` | `/signup` | Auth |
+| `LoginController.php` | `/login` | Auth |
+| `UserExistsController.php` | `/userexists` | Auth |
+| `RequestPasswordResetController.php` | `/requestpasswordreset` | Auth |
+| `FolderCreateController.php` | `/foldercreate` | Notes |
+| `NoteCreateController.php` | `/notecreate` | Notes |
 
 ---
 
@@ -175,7 +201,7 @@ URL: /api/login
 
 ### Database (`src/Database/`)
 - `Connection.php` — MySQLi singleton with persistent connections
-- `Migration.php` — auto-runs `.up.sql` files on startup
+- `Migration.php` — tracks migrations in a `migrations` DB table, auto-runs pending `.up.sql` files on startup (idempotent — safe to re-run)
 
 ---
 
@@ -211,4 +237,30 @@ No routing configuration needed.
 
 ---
 
-*See also: [Services Reference](Services-Reference) · [Database Schema](Database-Schema) · [Environment Variables](Environment-Variables)*
+## Notes Module (Optional)
+
+The `notes/` directory is a **self-contained module** that demonstrates how to build features on top of the auth API. It can be removed entirely without affecting the core auth system.
+
+### How It Plugs In
+1. `src/load.php` conditionally loads `notes/load.php` if it exists
+2. `notes/load.php` defines `NOTES_PATH` and auto-loads its Store + Controller classes
+3. `Router.php` scans `notes/Controllers/` in addition to `src/Controllers/` when `NOTES_PATH` is defined
+4. `index.php` runs notes migrations from `notes/Database/migrations/` if the directory exists
+
+### Module Structure
+- **Controllers** — 9 endpoints (folder CRUD + note CRUD), all require bearer token authentication
+- **Store** — `Folder.php` and `Note.php` handle business logic and DB access
+- **Migrations** — separate from auth migrations, tracked in the same `migrations` table
+
+### Building Your Own Module
+Replace the `notes/` folder with your own module. Just follow the same pattern:
+1. Create `yourmodule/load.php` defining a path constant
+2. Add controllers extending `Controller`
+3. Add store classes for business logic
+4. Add `.up.sql` / `.down.sql` migrations
+
+See [Notes Module Guide](Notes-Module.md) for the complete walkthrough.
+
+---
+
+*See also: [Services Reference](Services-Reference.md) · [Database Schema](Database-Schema.md) · [Environment Variables](Environment-Variables.md)*

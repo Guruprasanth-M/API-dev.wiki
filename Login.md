@@ -254,8 +254,8 @@ const login = async (username, password) => {
 
 Store both tokens securely:
 - `access_token` → Use in `Authorization: Bearer <token>` header
-- `refresh_token` → Use when access_token expires → [POST /refresh](Refresh)
+- `refresh_token` → Use when access_token expires → [POST /refresh](Refresh.md)
 
 ---
 
-*See also: [Signup](Signup) · [Refresh](Refresh) · [Logout](Logout) · [Is Logged In](IsLoggedIn)*
+*See also: [Signup](Signup.md) · [Refresh](Refresh.md) · [Logout](Logout.md) · [Is Logged In](IsLoggedIn.md)*

@@ -194,8 +194,8 @@ const requestReset = async (email) => {
 
 ## Next Step
 
-→ [POST /resetpassword](ResetPassword)
+→ [POST /resetpassword](ResetPassword.md)
 
 ---
 
-*See also: [Reset Password](ResetPassword) · [Login](Login)*
+*See also: [Reset Password](ResetPassword.md) · [Login](Login.md)*

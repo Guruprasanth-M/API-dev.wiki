@@ -235,4 +235,4 @@ export default api;
 
 ---
 
-*See also: [Login](Login) · [Logout](Logout) · [Authentication Overview](Authentication-Overview)*
+*See also: [Login](Login.md) · [Logout](Logout.md) · [Authentication Overview](../Authentication-Overview.md)*

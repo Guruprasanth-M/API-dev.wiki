@@ -226,4 +226,4 @@ const getCurrentUser = async () => {
 
 ---
 
-*See also: [Is Logged In](IsLoggedIn) · [About](About) · [Signup](Signup)*
+*See also: [Is Logged In](IsLoggedIn.md) · [About](About.md) · [Signup](Signup.md)*
