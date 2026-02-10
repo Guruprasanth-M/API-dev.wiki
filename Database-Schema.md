@@ -198,4 +198,4 @@ All `.down.sql` files exist for rollback support.
 
 ---
 
-*See also: [Environment Variables](Environment-Variables.md) · [Architecture](Architecture.md)*
+*See also: [Environment Variables](Environment-Variables) · [Architecture](Architecture)*

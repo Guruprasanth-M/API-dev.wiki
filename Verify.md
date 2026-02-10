@@ -176,12 +176,12 @@ const verifyEmail = async (token) => {
 
 ## Next Step After Verification
 
-→ [POST /login](Login.md)
+→ [POST /login](Login)
 
 If the token has expired, request a new one:
 
-→ [POST /resendverification](ResendVerification.md)
+→ [POST /resendverification](ResendVerification)
 
 ---
 
-*See also: [Signup](Signup.md) · [Resend Verification](ResendVerification.md) · [Login](Login.md)*
+*See also: [Signup](Signup) · [Resend Verification](ResendVerification) · [Login](Login)*

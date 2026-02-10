@@ -115,4 +115,4 @@ curl -X POST https://your-domain.com/api/test \
 
 ---
 
-*See also: [About](About.md) · [Is Logged In](IsLoggedIn.md)*
+*See also: [About](About) · [Is Logged In](IsLoggedIn)*

@@ -344,4 +344,4 @@ const callApi = async (endpoint, body = {}, token = null) => {
 
 ---
 
-*See also: [Authentication Overview](Authentication-Overview.md) · [Home](Home.md)*
+*See also: [Authentication Overview](Authentication-Overview) · [Home](Home)*

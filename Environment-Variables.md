@@ -110,4 +110,4 @@ If a variable is not set, these defaults are used:
 
 ---
 
-*See also: [Architecture](Architecture.md) · [Database Schema](Database-Schema.md)*
+*See also: [Architecture](Architecture) · [Database Schema](Database-Schema)*

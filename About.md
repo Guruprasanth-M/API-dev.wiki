@@ -173,4 +173,4 @@ const getAbout = async () => {
 
 ---
 
-*See also: [Is Logged In](IsLoggedIn.md) · [User Exists](UserExists.md) · [Test](Test.md)*
+*See also: [Is Logged In](IsLoggedIn) · [User Exists](UserExists) · [Test](Test)*

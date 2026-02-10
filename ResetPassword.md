@@ -204,4 +204,4 @@ const resetPassword = async (token, newPassword) => {
 
 ---
 
-*See also: [Request Password Reset](RequestPasswordReset.md) · [Login](Login.md)*
+*See also: [Request Password Reset](RequestPasswordReset) · [Login](Login)*

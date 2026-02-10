@@ -166,4 +166,4 @@ const resendVerification = async (email) => {
 
 ---
 
-*See also: [Signup](Signup.md) · [Verify](Verify.md) · [Login](Login.md)*
+*See also: [Signup](Signup) · [Verify](Verify) · [Login](Login)*

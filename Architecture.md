@@ -259,8 +259,8 @@ Replace the `notes/` folder with your own module. Just follow the same pattern:
 3. Add store classes for business logic
 4. Add `.up.sql` / `.down.sql` migrations
 
-See [Notes Module Guide](Notes-Module.md) for the complete walkthrough.
+See [Notes Module Guide](Notes-Module) for the complete walkthrough.
 
 ---
 
-*See also: [Services Reference](Services-Reference.md) · [Database Schema](Database-Schema.md) · [Environment Variables](Environment-Variables.md)*
+*See also: [Services Reference](Services-Reference) · [Database Schema](Database-Schema) · [Environment Variables](Environment-Variables)*

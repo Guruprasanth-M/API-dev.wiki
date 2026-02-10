@@ -160,4 +160,4 @@ const logout = async () => {
 
 ---
 
-*See also: [Login](Login.md) · [Refresh](Refresh.md) · [Is Logged In](IsLoggedIn.md)*
+*See also: [Login](Login) · [Refresh](Refresh) · [Is Logged In](IsLoggedIn)*

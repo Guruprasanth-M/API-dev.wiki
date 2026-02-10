@@ -224,4 +224,4 @@ export const AuthProvider = ({ children }) => {
 
 ---
 
-*See also: [Login](Login.md) · [Refresh](Refresh.md) · [Logout](Logout.md)*
+*See also: [Login](Login) · [Refresh](Refresh) · [Logout](Logout)*
